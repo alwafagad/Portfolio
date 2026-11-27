@@ -4,11 +4,11 @@ import './footer.css'
 
 function Footer() {
   return (
-    <section className='footer'>
+    <footer className='footer'>
       <div className="copy-right">
         <small>&copy; Alwafa Gad </small>
       </div>
-    </section>
+    </footer>
   )
 }
 

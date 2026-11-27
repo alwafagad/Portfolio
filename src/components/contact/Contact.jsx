@@ -16,8 +16,8 @@ const contactData = [
     id: 2,
     icon: <MdOutlineWhatsapp />,
     title: "Whatsapp",
-    info: "201090171172",
-    link: "http://wa.me/201090171172",
+    info: "alwafagad",
+    link: "http://wa.me/alwafagad",
   },
   {
     id: 3,
@@ -50,10 +50,18 @@ function Contact() {
           ))}
         </div>
 
-        <form action=''>
+        <form
+          onSubmit={(e) => {
+            e.target.reset();
+            e.preventDefault();
+          }}>
           <input type='text' placeholder='Full Name' name='name' />
           <input type='email' placeholder='Your Email' name='email' />
-          <textarea rows={10} placeholder="Enter Your Massage" name='' id=''></textarea>
+          <textarea
+            rows={10}
+            placeholder='Enter Your Massage'
+            name=''
+            id=''></textarea>
           <button className='btn btn-primary'>Send Massage</button>
         </form>
       </div>

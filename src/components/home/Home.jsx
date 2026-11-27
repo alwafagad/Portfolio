@@ -6,7 +6,7 @@ import HomeSocials from "./HomeSocials";
 
 function home() {
   return (
-    <div className='home'>
+    <div className='home' id="home">
       <div className='container home-container'>
         <div className='home-content'>
           <h4>Hello, I'm</h4>

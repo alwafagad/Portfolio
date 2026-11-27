@@ -1,0 +1,38 @@
+nav{
+    background: rgba(0,0,0,0.3);
+    width: max-content;
+    padding: 0.3rem 1.2rem;
+    z-index: 10;
+    position: fixed;
+    left: 50%;
+    bottom: 2rem;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 0.8rem;
+    border-radius: 3rem;
+    backdrop-filter: blur(15px);
+
+    a{
+        background: transparent;
+        padding: .7rem;
+        border-radius: 50%;
+        color: var(--color-light);
+        font-size: 1.1rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        &.active{
+            background: var(--color-primary);
+            color: var(--color-white);
+        }
+
+        &:hover{
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        svg{
+            font-size: 18px;
+        }
+    }
+}

@@ -6,9 +6,9 @@ import { FaTelegram } from "react-icons/fa";
 function HomeSocials() {
   return (
     <div className='home-socials'>
-      <a href='#' target='_blank'><FaFacebook /></a>
-      <a href='#' target='_blank'><FaGithub /></a>
-      <a href='#' target='_blank'><FaTelegram /></a>
+      <a href='https://www.facebook.com/alwafagad169' target='_blank'><FaFacebook /></a>
+      <a href='https://github.com/wragab169-cpu' target='_blank'><FaGithub /></a>
+      <a href='https://t.me/alwafagad' target='_blank'><FaTelegram /></a>
     </div>
   );
 }

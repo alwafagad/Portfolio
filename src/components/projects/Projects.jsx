@@ -54,7 +54,7 @@ const portfolioData = [
 
 function Projects() {
   return (
-    <section className='projects'>
+    <section className='projects' id="projects">
       <div className='top-section'>
         <h5>Selected Work</h5>
         <h2>Projects</h2>
