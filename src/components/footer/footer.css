@@ -1,0 +1,14 @@
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+
+  .copy-right {
+    margin-bottom: 15px;
+
+    small {
+      color: var(--color-light);
+    }
+  }
+}

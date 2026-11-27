@@ -1,0 +1,97 @@
+.home {
+  height: 100vh;
+  min-height: 600px;
+  padding-top: 100px;
+  overflow: hidden;
+}
+
+.home-container {
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.btns {
+  display: flex;
+  gap: 1.2rem;
+  margin-top: 2.5rem;
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+  .btns .btn {
+    font-size: 1.6rem;
+    width: 40%;
+  }
+}
+
+.home-container h4 {
+  font-size: 1.5rem;
+}
+
+.home-container .me {
+  width: 20rem;
+  height: 25rem;
+  background: linear-gradient(var(--color-primary), transparent);
+  border-radius: 12rem 12rem 0 0;
+  margin: 2.5rem auto;
+  padding: 5rem 1.5rem 1.5rem 1.5rem;
+  overflow: hidden;
+}
+
+.scroll-dawn {
+  transform: rotate(90deg);
+  position: absolute;
+  right: 0;
+  bottom: 5rem;
+}
+
+.home-socials {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  left: 0;
+  bottom: 3rem;
+  position: absolute;
+  align-items: center;
+}
+
+.home-socials a {
+  font-size: 25px;
+}
+
+/* Responsive */
+
+@media (max-width: 1050px) {
+  .home {
+    height: auto;
+    min-height: auto;
+    padding-bottom: 4rem;
+  }
+  .home-socials,
+  .scroll-dawn {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .home {
+    height: auto;
+    padding-top: 5rem;
+  }
+  .home-socials,
+  .scroll-dawn {
+    display: none;
+  }
+  .home h1 {
+    font-size: 3rem;
+  }
+  .home-container .me {
+    max-width: 100%;
+    width: 300px;
+    height: 380px;
+  }
+}

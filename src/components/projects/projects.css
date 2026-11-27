@@ -1,0 +1,37 @@
+.projects-container {
+  display: flex;
+  justify-content: start;
+  flex-wrap: wrap;
+  gap: 5%;
+
+  .portfolio-item {
+    width: 30%;
+    background-color: var(--color-bg-variant);
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    transition: var(--transition);
+    margin-bottom: 5%;
+
+    @media (max-width:1024px) {
+        width: 47%;
+    }
+
+    @media (max-width:600px) {
+        width: 100%;
+    }
+
+    .portfolio-item-img {
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    h3 {
+      margin: 10px 0 15px;
+    }
+    .portfolio-item-btns {
+      display: flex;
+      gap: 5%;
+      margin-bottom: 5%;
+    }
+  }
+}

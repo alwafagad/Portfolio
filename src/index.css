@@ -1,0 +1,123 @@
+html {
+  font-size: 67%;
+  scroll-behavior: smooth;
+}
+
+@font-face {
+  font-family: "main-font";
+  src: url(./assets/fonts/DMSans.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+:root {
+  --color-bg: #1f1f38;
+  --color-bg-variant: #2c2c6c;
+  --color-primary: #4db5ff;
+  --color-primary-variant: rgba(77, 181, 255, 0.6);
+  --color-white: #fff;
+  --color-light: rgba(255, 255, 255, 0.6);
+  --transition: all 0.4 ease;
+}
+
+body {
+  font-family: "main-font", sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-white);
+  line-height: 1.7;
+  background-image: url(assets/bg-texture.png);
+}
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 500;
+}
+h1 {
+  font-size: 3.5rem;
+}
+section {
+  padding-top: 8rem;
+}
+
+.top-section h2 {
+  text-align: center;
+  color: var(--color-primary);
+  margin-bottom: 3rem;
+  font-size: 2rem;
+}
+
+.top-section h5 {
+  text-align: center;
+  color: var(--color-light);
+  font-size: 1rem;
+}
+
+.text-light {
+  color: var(--color-light);
+}
+a {
+  color: var(--color-primary);
+  transition: var(--transition);
+  font-size: 1.5rem;
+}
+a:hover {
+  color: var(--color-white);
+}
+.btn {
+  width: max-content;
+  display: inline-block;
+  padding: 0.75rem 1.2rem;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  border: 1px solid var(--color-primary);
+  transition: var(--transition);
+  font-size: 1.3rem;
+}
+.btn:hover {
+  background-color: var(--color-white);
+  color: var(--color-bg);
+  border-color: transparent;
+}
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-bg);
+}
+img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* media quary tablet */
+@media (max-width: 1024px) {
+  .container {
+    width: 85%;
+  }
+  section {
+    padding-top: 6rem;
+  }
+}
+
+/* media quary mobile */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+  }
+  section {
+    padding-top: 4rem;
+  }
+  .top-section h2 {
+    margin-bottom: 2rem;
+  }
+}
