@@ -10,14 +10,14 @@ const contactData = [
     icon: <MdOutlineEmail />,
     title: "Email",
     info: "wragab169@gmail.com",
-    link: "http://mailto:wragab169@gmail.com",
+    link: "mailto:wragab169@gmail.com",
   },
   {
     id: 2,
     icon: <MdOutlineWhatsapp />,
     title: "Whatsapp",
-    info: "alwafagad",
-    link: "http://wa.me/alwafagad",
+    info: "201090171172",
+    link: "http://wa.me/201090171172",
   },
   {
     id: 3,
