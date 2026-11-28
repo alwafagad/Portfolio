@@ -12,8 +12,8 @@ const portfolioData = [
     id: 1,
     image: IMG1,
     title: "Portfolio Item 1",
-    github: "http://github.com/project1",
-    demo: "http://demo1.com",
+    github: "https://wragab169-cpu.github.io/Template_HCJ",
+    demo: "https://wragab169-cpu.github.io/Template_HCJ",
   },
   {
     id: 2,
@@ -54,7 +54,7 @@ const portfolioData = [
 
 function Projects() {
   return (
-    <section className='projects' id="projects">
+    <section className='projects' id='projects'>
       <div className='top-section'>
         <h5>Selected Work</h5>
         <h2>Projects</h2>
