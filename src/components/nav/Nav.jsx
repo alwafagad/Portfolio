@@ -1,11 +1,9 @@
-import React from "react";
+import React, { useState } from "react";
 import "./nav.css";
 import { IoHomeOutline } from "react-icons/io5";
 import { LuUserRound } from "react-icons/lu";
 import { GoProjectSymlink } from "react-icons/go";
 import { BiMessage } from "react-icons/bi";
-
-import { useState } from "react";
 
 function Nav() {
   const [activeNav, setActiveNav] = useState("#home");
@@ -15,9 +13,7 @@ function Nav() {
       icon: <IoHomeOutline />,
       link: "#home",
     },
-    { id: "about",
-      icon: <LuUserRound />,
-      link: "#about" },
+    { id: "about", icon: <LuUserRound />, link: "#about" },
     {
       id: "projects",
       icon: <GoProjectSymlink />,
@@ -32,7 +28,7 @@ function Nav() {
 
   return (
     <nav>
-      {links.map(({id, icon, link}) => (
+      {links.map(({ id, icon, link }) => (
         <a
           key={id}
           href={link}
