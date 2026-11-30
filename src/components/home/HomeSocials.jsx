@@ -7,7 +7,7 @@ function HomeSocials() {
   return (
     <div className='home-socials'>
       <a href='https://www.facebook.com/alwafagad169' target='_blank'><FaFacebook /></a>
-      <a href='https://github.com/wragab169-cpu' target='_blank'><FaGithub /></a>
+      <a href='https://github.com/alwafagad' target='_blank'><FaGithub /></a>
       <a href='https://t.me/alwafagad' target='_blank'><FaTelegram /></a>
     </div>
   );
