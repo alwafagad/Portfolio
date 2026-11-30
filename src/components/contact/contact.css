@@ -4,31 +4,41 @@
   grid-template-columns: 30% 58%;
   gap: 12%;
   margin-bottom: 11%;
+  background: var(--color-bg);
+  padding: 2rem;
+  border: 1px solid var(--color-bg-variant);
+  border-radius: 1.5rem;
 
-  @media (max-width: 1024px) {
-    grid-template-columns: 1fr;
-    gap: 10%;
-  }
-  @media (max-width: 600px) {
-    width: 90%;
+  .text {
+    h2 {
+      font-size: 5rem;
+      color: var(--color-white);
+      line-height: 1.2;
+      margin-bottom: 1.5rem;
+    }
+    p {
+      font-size: 1.5rem;
+      color: var(--color-light);
+    }
   }
 
   .contact-options {
-    display: flex;
-    flex-direction: column;
-    gap: 5%;
+    display: grid;
+    gap: 1rem;
 
     .contact-option {
       border-radius: 1.5rem;
-      padding: 10%;
+      padding: 5%;
       background: var(--color-bg-variant);
       text-align: center;
       transition: var(--transition);
       border: 1px solid transparent;
+      font-size: 0.9rem;
 
       &:hover {
         border-color: var(--color-primary-variant);
         background-color: transparent;
+        transform: translateY(-3px);
       }
 
       svg {
@@ -37,31 +47,51 @@
       h5 {
         font-size: 1rem;
       }
-      a {
-        font-size: 0.9rem;
+      h4 {
+        color: var(--color-white);
       }
     }
   }
+}
 
-  form {
-    display: flex;
-    flex-direction: column;
-    gap: 5%;
+/* ########################## */
+/* Override */
 
-    input,
-    textarea {
-      width: 100%;
-      padding: 1.5rem;
-      border-radius: 1rem;
-      background: transparent;
-      color: var(--color-white);
-      resize: none;
-      border: 1px solid var(--color-primary-variant);
-    }
+.contact-container {
+  width: min(100% - 2rem, 1000px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(1.5rem, 6vw, 4rem);
+  padding: clamp(1.25rem, 4vw, 3rem);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 24px;
+  backdrop-filter: blur(10px);
+}
 
-    button {
-      font-size: 18px;
-      padding: 14px 30px;
-    }
+.text,
+.contact-options {
+  min-width: 0; /* يمنع الإيميل الطويل من كسر الـ grid */
+}
+
+/* Override Media  */
+@media (max-width: 768px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .text p {
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-option {
+    flex-direction: row;
+    justify-content: flex-start;
+    text-align: left;
+    gap: 0.75rem;
   }
 }

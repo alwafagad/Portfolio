@@ -37,33 +37,19 @@ function Contact() {
       </div>
 
       <div className='container contact-container'>
+        <div className='text'>
+          <h2>Let's work together</h2>
+          <p>Open to junior roles, internships, and freelance projects.</p>
+        </div>
         <div className='contact-options'>
           {contactData.map(({ id, icon, title, info, link }) => (
-            <article key={id} className='contact-option'>
+            <a key={id} className='contact-option' href={link} target='blank'>
               {icon}
               <h4>{title}</h4>
               <h5>{info}</h5>
-              <a href={link} target='blank'>
-                Send Massage
-              </a>
-            </article>
+            </a>
           ))}
         </div>
-
-        <form
-          onSubmit={(e) => {
-            e.target.reset();
-            e.preventDefault();
-          }}>
-          <input type='text' placeholder='Full Name' name='name' />
-          <input type='email' placeholder='Your Email' name='email' />
-          <textarea
-            rows={10}
-            placeholder='Enter Your Massage'
-            name=''
-            id=''></textarea>
-          <button className='btn btn-primary'>Send Massage</button>
-        </form>
       </div>
     </section>
   );
