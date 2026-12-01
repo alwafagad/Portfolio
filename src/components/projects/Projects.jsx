@@ -1,5 +1,6 @@
 import React from "react";
 import "./projects.css";
+import HCJ1 from "../../assets/HCJ1.png";
 import IMG1 from "../../assets/portfolio1.jpg";
 import IMG2 from "../../assets/portfolio2.jpg";
 import IMG3 from "../../assets/portfolio3.jpg";
@@ -10,45 +11,10 @@ import IMG6 from "../../assets/portfolio6.jpg";
 const portfolioData = [
   {
     id: 1,
-    image: IMG1,
-    title: "Portfolio Item 1",
-    github: "https://wragab169-cpu.github.io/Template_HCJ",
-    demo: "https://wragab169-cpu.github.io/Template_HCJ",
-  },
-  {
-    id: 2,
-    image: IMG2,
-    title: "Portfolio Item 2",
-    github: "http://github.com/project2",
-    demo: "http://demo2.com",
-  },
-  {
-    id: 3,
-    image: IMG3,
-    title: "Portfolio Item 3",
-    github: "http://github.com/project3",
-    demo: "http://demo3.com",
-  },
-  {
-    id: 4,
-    image: IMG4,
-    title: "Portfolio Item 4",
-    github: "http://github.com/project4",
-    demo: "http://demo4.com",
-  },
-  {
-    id: 5,
-    image: IMG5,
-    title: "Portfolio Item 5",
-    github: "http://github.com/project5",
-    demo: "http://demo5.com",
-  },
-  {
-    id: 6,
-    image: IMG6,
-    title: "Portfolio Item 6",
-    github: "http://github.com/project6",
-    demo: "http://demo6.com",
+    image: HCJ1,
+    title: "Template_HCJ",
+    github: "https://alwafagad.github.io/Template_HCJ",
+    demo: "https://alwafagad.github.io/Template_HCJ",
   },
 ];
 

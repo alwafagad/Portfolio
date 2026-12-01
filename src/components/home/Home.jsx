@@ -25,7 +25,7 @@ function home() {
           <img src={Me} alt='' />
         </div>
         <a href='#about' className='scroll-dawn'>
-          Scroll Dawn
+          Scroll Down
         </a>
         <HomeSocials />
       </div>

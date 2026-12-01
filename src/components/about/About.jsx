@@ -23,32 +23,33 @@ function About() {
         <div className='about-content'>
           <div className='about-cards'>
             <div className='about-card'>
-              <FaAward className="about-icon"/>
+              <FaAward className='about-icon' />
               <h5>Experience</h5>
-              <small>3+ years working</small>
+              <small>Junior Developer</small>
             </div>
 
             <div className='about-card'>
-              <FaUsers className="about-icon"/>
-              <h5>Clients</h5>
-              <small>200+ worldwide</small>
+              <FaUsers className='about-icon' />
+              <h5>Availability</h5>
+              <small>Open to Freelance</small>
             </div>
 
             <div className='about-card'>
-              <VscFolderLibrary className="about-icon"/>
+              <VscFolderLibrary className='about-icon' />
               <h5>Projects</h5>
-              <small>80+ Completed</small>
+              <small>4 Completed</small>
             </div>
           </div>
 
           <p>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Itaque
-            repellat minus nostrum impedit qui, veritatis autem in dolorum
-            nulla, magni possimus, consequatur sapiente aut? Ut fugiat sapiente
-            quo repellendus quae.
+            I'm a full-stack developer who builds responsive web apps with
+            React, Next.js and Node.js. I'm open to junior roles, internships,
+            and freelance projects.
           </p>
 
-          <a href="#contact" className="btn btn-primary">Let's talk</a>
+          <a href='#contact' className='btn btn-primary'>
+            Let's talk
+          </a>
         </div>
       </div>
     </section>
