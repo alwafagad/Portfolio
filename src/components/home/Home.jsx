@@ -11,7 +11,7 @@ function home() {
         <div className='home-content'>
           <h4>Hello, I'm</h4>
           <h1>Alwafa Gad</h1>
-          <h4>Frontend Developer</h4>
+          <h4>Full-Stack Developer</h4>
           <div className='btns'>
             <a href={CV} download target='blank' className='btn'>
               Download CV
